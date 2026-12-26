@@ -31,4 +31,4 @@ jobs:
 
       # 4. Run your Python script
       - name: Run NumpyTest.py
-        run:  Python NumpyTest.py
+        run:  python NumpyTest.py
